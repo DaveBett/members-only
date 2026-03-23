@@ -1,6 +1,8 @@
 class Post < ApplicationRecord
   before_action :require_login [:new, :create]
 
+  def new
+  end
 
   private
 
